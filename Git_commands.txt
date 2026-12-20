@@ -1,0 +1,5 @@
+# git init   Start Git tracking
+# git add .  Prepare files
+# git commit   Save a version
+# git push   Upload to GitHub
+# git clone Download a repository
